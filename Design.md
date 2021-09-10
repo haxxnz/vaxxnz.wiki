@@ -13,8 +13,8 @@ We are solving for one key user need - to find and get a vaccination.
 
 **We solve for two key workflows**
 
-- **Vaccination Today:** You want to get vaccinated today without filling any forms or making a booking, but you don't know where. 
-- **Vaccination in the future:** You want to get vaccinated at some point in the future, at a time that is convenient for you, and you don't mind making a booking.
+- **Get a Vaccination Today:** You want to get vaccinated today without filling any forms or making a booking, but you don't know where. 
+- **Get a Vaccination in the future:** You want to get vaccinated at some point in the future, at a time that is convenient for you, and you don't mind making a booking.
 
 
 # Functional Requirements
