@@ -17,8 +17,14 @@ We are solving for one key user need - to get vaccinated.
 
 # Interaction Design
 
+***
+
 **Immediate gratification today**
 - Visit page > pick vaccine outlet > go get vaxxed
+
+
+***
+
 
 **Booking in the future**
 - Visit page > pick day you want to get vaxxed > find venue and timeslot > make booking on bookmyvaccine > go get vaxxed when the booking is due
