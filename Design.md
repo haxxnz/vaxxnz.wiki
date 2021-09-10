@@ -8,7 +8,7 @@ Adapted from JJG [Elements of design](http://www.jjg.net/elements/pdf/elements.p
 
 # User Needs
 
-We are solving for one key user need - to get vaccinated. 
+We are solving for one key user need - to find and get a vaccination. 
 
 
 **We solve for two key workflows**
