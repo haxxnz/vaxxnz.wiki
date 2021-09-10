@@ -1,4 +1,4 @@
-This page outlines a list of considerations we used that influence our decisions when designing for Vaxx.nz
+This page outlines a list of considerations we used that influence our design decisions when working on Vaxx.nz
 
 **Secondary considerations that will affect your designs are**
 - Technical (What can our open source contributors and maintainers accomplish? / What are they willing to?) 
