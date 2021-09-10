@@ -30,3 +30,19 @@ We are solving for one key user need - to get vaccinated.
 
 ***
 
+
+# Interface design
+- header
+- explainer
+- filter
+- available slots
+  - Today
+  - In the future
+- footer
+
+
+
+
+
+
+
