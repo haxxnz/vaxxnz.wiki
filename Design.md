@@ -32,15 +32,16 @@ We are solving for one key user need - to get vaccinated.
 
 
 # Interface design
-- header
-- explainer
-- filter
-- available slots
-  - Today
-  - In the future
-- footer
+- **Header** - home logo, misc links and language picker
+- **Explainer** - what can i do here? get vaxxed?
+- **Filter** - set where i am in the world and how far i am willing to go
+- **Available slots** - how many slots are available...
+  - Today (venues) - right now without a booking
+  - In the future (calendar) - in the future with a booking?
+- footer - misc links
 
-
+# Visual Design 
+https://www.figma.com/file/4oWThzqdwnGO0ibpbWR3zd/Vaxxtastic?node-id=196%3A1161 
 
 
 
