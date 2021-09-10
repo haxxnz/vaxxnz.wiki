@@ -12,7 +12,7 @@ We are solving for one key user need - to get vaccinated.
 # Functional Requirements
 
 - See a list of available vaccination bookings near me
-- Define where I am with a form
+- Define where I am with a location filter
 
 
 # Interaction Design
