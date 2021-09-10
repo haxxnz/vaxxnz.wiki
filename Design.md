@@ -27,7 +27,7 @@ We are solving for one key user need - to find and get a vaccination.
 
 
 **Vaccination Today**
-- Visit page > pick venue > find out where to go > physically go get vaxxed
+- Visit page > pick an eligible location that offers jabs > find out where this location is > physically go get vaxxed
 
 
 ***
