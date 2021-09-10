@@ -1,3 +1,11 @@
+This page outlines a list of considerations we used that influence our decisions when designing for Vaxx.nz
+
+**Secondary considerations are **
+- Technical (What can our open source contributors and maintainers accomplish?) 
+- Content / Data (What are our data sources actually sending us? Is the data easy to use?)
+
+Adapted from JJG [Elements of design](http://www.jjg.net/elements/pdf/elements.pdf)
+
 # User Needs
 
 We are solving for one key user need - to get vaccinated. 
