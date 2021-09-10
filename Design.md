@@ -9,3 +9,16 @@ We are solving for one key user need - to get vaccinated.
 - You want to get vaccinated at some point in the future, at a time that is convenient for you, and you don't mind making a booking.
 
 
+# Functional Requirements
+
+- See a list of available vaccination bookings near me
+- Define where I am with a form
+
+
+# Interaction Design
+
+**Immediate gratification today**
+- Visit page > pick vaccine outlet > go get vaxxed
+
+**Booking in the future**
+- Visit page > pick day you want to get vaxxed > find venue and timeslot > make booking on bookmyvaccine > go get vaxxed when the booking is due
