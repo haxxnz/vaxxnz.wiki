@@ -11,7 +11,7 @@ We are solving for one key user need - to get vaccinated.
 
 # Functional Requirements
 
-- See a list of available vaccination bookings near me
+- See a list of available vaccination bookings near me that are happening soon
 - Define where I am with a location filter
 
 
